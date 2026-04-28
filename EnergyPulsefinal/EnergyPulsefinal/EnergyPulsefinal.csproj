@@ -1,0 +1,165 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <!--<UserSecretId>ea286ef2-70ff-4f58-96a7-d665570d8bd9</UserSecretId>-->
+    <TypeScriptCompileBlocked>true</TypeScriptCompileBlocked>
+    <TypeScriptToolsVersion>Latest</TypeScriptToolsVersion>
+    <IsPackable>false</IsPackable>
+    <SpaRoot>ClientApp\</SpaRoot>
+    <DefaultItemExcludes>$(DefaultItemExcludes);$(SpaRoot)node_modules\**</DefaultItemExcludes>
+    <StartupObject>EnergyPulsefinal.Program</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MailKit" Version="2.7.0" />
+    <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="8.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="3.1.5" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="3.1.5" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="3.1.5" />
+    <PackageReference Include="Microsoft.AspNetCore.SpaServices.Extensions" Version="3.1.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="3.1.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="3.1.5">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.1.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="3.1.5">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="3.1.3" />
+    <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Don't publish the SPA source files, but do show them in the project files list -->
+    <Content Remove="$(SpaRoot)**" />
+    <None Remove="$(SpaRoot)**" />
+    <None Include="$(SpaRoot)**" Exclude="$(SpaRoot)node_modules\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="ClientApp\src\components\Astrolog.tsx" />
+    <None Remove="ClientApp\src\components\Astrologija.tsx" />
+    <None Remove="ClientApp\src\components\BecomeGuru.tsx" />
+    <None Remove="ClientApp\src\components\Details.tsx" />
+    <None Remove="ClientApp\src\components\Footer.tsx" />
+    <None Remove="ClientApp\src\components\Forum.tsx" />
+    <None Remove="ClientApp\src\components\Library.tsx" />
+    <None Remove="ClientApp\src\components\LifeCouch.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\AstrologExpert.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Book.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Break.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\DetailsAstrolog.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\DetailsBook.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\DetailsKristal.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\DetailsLifeCouch.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\DetailsPaketi.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\DetailsPromocija.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\DetailsTarot.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Komentar.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Kristal.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Kristali.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\LifeCouchExpert.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Paket.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Question.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Registration.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\ServiceAstolog.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\ServiceLifeCouch.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\ServiceReiki.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\ServiceTarot.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\TarotExpert.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\Topic.tsx" />
+    <None Remove="ClientApp\src\components\myComponents\TopicDetails.tsx" />
+    <None Remove="ClientApp\src\components\Payment.tsx" />
+    <None Remove="ClientApp\src\components\PaymentForm.tsx" />
+    <None Remove="ClientApp\src\components\Profile.tsx" />
+    <None Remove="ClientApp\src\components\Promocija.tsx" />
+    <None Remove="ClientApp\src\components\Promocije.tsx" />
+    <None Remove="ClientApp\src\components\Reiki.tsx" />
+    <None Remove="ClientApp\src\components\Support.tsx" />
+    <None Remove="ClientApp\src\components\Tarot.tsx" />
+    <None Remove="ClientApp\src\components\UserProfile.tsx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\AstrologExpert.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Book.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Break.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\DetailsAstrolog.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\DetailsBook.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\DetailsKristal.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\DetailsLifeCouch.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\DetailsPaketi.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\DetailsPromocija.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\DetailsTarot.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Komentar.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Kristal.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Kristali.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\LifeCouchExpert.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Paket.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Question.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Registration.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\ReikiExpert.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Astrologija.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\BecomeGuru.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\DetailsReiki.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Footer.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Forum.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Library.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\LifeCouch.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\ServiceAstolog.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\ServiceLifeCouch.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\ServiceReiki.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\ServiceTarot.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\TarotExpert.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\Topic.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\TopicDetails.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Payment.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\myComponents\PaymentForm.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Profile.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Promocija.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Promocije.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Reiki.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Support.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\Tarot.tsx" />
+    <TypeScriptCompile Include="ClientApp\src\components\UserProfile.tsx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="ClientApp\src\img\" />
+    <Folder Include="Images\UserProfile\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Application\Application.csproj" />
+    <ProjectReference Include="..\Infrastructure\Infrastructure.csproj" />
+    <ProjectReference Include="..\Persistence\Persistence.csproj" />
+  </ItemGroup>
+  <Target Name="DebugEnsureNodeEnv" BeforeTargets="Build" Condition=" '$(Configuration)' == 'Debug' And !Exists('$(SpaRoot)node_modules') ">
+    <!-- Ensure Node.js is installed -->
+    <Exec Command="node --version" ContinueOnError="true">
+      <Output TaskParameter="ExitCode" PropertyName="ErrorCode" />
+    </Exec>
+    <Error Condition="'$(ErrorCode)' != '0'" Text="Node.js is required to build and run this project. To continue, please install Node.js from https://nodejs.org/, and then restart your command prompt or IDE." />
+    <Message Importance="high" Text="Restoring dependencies using 'npm'. This may take several minutes..." />
+    <Exec WorkingDirectory="$(SpaRoot)" Command="npm install" />
+  </Target>
+
+  <Target Name="PublishRunWebpack" AfterTargets="ComputeFilesToPublish">
+    <!-- As part of publishing, ensure the JS resources are freshly built in production mode -->
+    <Exec WorkingDirectory="$(SpaRoot)" Command="npm install" />
+    <Exec WorkingDirectory="$(SpaRoot)" Command="npm run build" />
+
+    <!-- Include the newly-built files in the publish output -->
+    <ItemGroup>
+      <DistFiles Include="$(SpaRoot)build\**; $(SpaRoot)build-ssr\**" />
+      <ResolvedFileToPublish Include="@(DistFiles->'%(FullPath)')" Exclude="@(ResolvedFileToPublish)">
+        <RelativePath>%(DistFiles.Identity)</RelativePath>
+        <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      </ResolvedFileToPublish>
+    </ItemGroup>
+  </Target>
+
+</Project>

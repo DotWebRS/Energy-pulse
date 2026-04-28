@@ -1,0 +1,19 @@
+﻿{
+  "navbar": {
+    "home": "POČETNA",
+    "astrology": "ASTROLOGIJA",
+    "tarot": "TAROT",
+    "lifecouch": "LIFE COUCH",
+    "reiki": "REIKI",
+    "forum": "FORUM",
+    "library": "BIBLIOTEKA",
+    "support": "PODRŠKA",
+    "becomeamember": "POSTANI ČLAN"
+  },
+
+  "home": {
+    "aboutH": "O NAMA",
+    "aboutP": "JavaScript uses a fixed number of bits, 64 of them, to store a single number value. There are only so many patterns you can make with 64 bits, which means that the number of different numbers that can be represented is limited. With N decimal digits, you can represent 10N numbers. Similarly, given 64 binary digits, you can represent 264 different numbers, which is about 18 quintillion (an 18 with 18 zeros after it). That’s a lot."
+
+  }
+}

@@ -1,0 +1,1057 @@
+/* Provide sufficient contrast against white background */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    overflow-x:hidden;
+    height: 100vh;
+}
+
+.normal {
+    height: 100vh;
+    z-index:100;
+}
+
+#userProfile {
+    display: none;
+}
+
+.navbar {
+    color: white !important;
+    background-color: #C5A883 !important;
+    margin-top: 0px !important;
+    z-index: 150 !important;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.text-dark {
+    color: white !important;
+}
+
+
+.nav-guru {
+    background-color: white !important;
+    border-radius: 20px !important;
+    color: #C5A883 !important; 
+}
+
+a.link {
+   color: white;
+   text-align: center;
+   font-weight: 600;
+   cursor: pointer;
+   padding-top: 2%;
+}
+
+.home-text {
+    text-align: justify;
+    z-index: 5;
+    position: fixed;
+    top: 100px;
+    color: black;
+}
+
+.zastave-1 {
+    padding: 1%;
+    z-index: 5000 !important;
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
+.zastave-2 {
+    padding: 1%;
+    z-index: 5000 !important;
+    position: fixed;
+    top: 10px;
+    right: 50px;
+}
+
+.blurred {
+    filter: blur(28px);
+    -webkit-filter: blur(28px);
+    background-color: #cfbad3;
+    opacity: 0.75;
+    z-index: 1 !important;
+    height: 100vh;
+    position: fixed;
+}
+
+.blurred-2 {
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    background-color: #cfbad3;
+    opacity: 0.75;
+    z-index: 0 !important;
+    height: 100vh;
+    position: fixed;
+}
+
+.details {
+    z-index: 3 !important;
+    background-color: #CBBDAC;
+    margin-top: 250px;
+    text-align: justify;
+    box-shadow: 5px 10px #888888;
+    border-radius: 10px 10px 0 0;
+    color: white;
+}
+
+.whitehed {
+    color: white;
+    text-align: center;
+}
+
+.women {
+    position: fixed;
+    bottom: -25px;
+    z-index: 4;
+}
+
+.women-payment {
+    position: fixed;
+    bottom: -25px;
+    z-index: -1;
+}
+.astrologija {
+    margin-top: 190px !important;
+    padding-left: 5%;
+    display:inline;
+    float:left;
+    width: 100%;
+}
+
+.dugmici-astro {
+    padding-top: 190px !important;
+    display: block;
+    color: white;
+    font-weight: 600;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.dugm {
+    color: white;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    padding: 2%;
+    text-align: center;
+    border-radius: 10px;
+    width: 36%;
+    cursor: pointer;
+}
+
+.text-astro {
+    background-color: #6d3155;
+    text-align: justify;
+    color: white;
+    padding-right: 1%;
+    padding-left: 1%;
+    border-radius: 10px;
+}
+
+#text-astro-h {
+    display:none;
+}
+
+#text-astro-p {
+    display: none;
+}
+
+#nazad {
+    background-color: #b883a3;
+    display: none;
+}
+
+#ini {
+    background-color: #FC3737;
+}
+
+#pak {
+    background-color: #FC3737;
+}
+
+#paketi {
+    display: none;
+}
+
+
+#oreikiju {
+    background-color: #C5A883;
+}
+
+#otarotu {
+    background-color: #C5A883;
+}
+
+#ast {
+    background-color: #C5A883;
+}
+
+#dne {
+    background-color: #C5A883;
+}
+
+#ned {
+    background-color: #A98E6C;
+}
+
+#mes {
+    background-color: #866B49;
+}
+
+#kla {
+    background-color: #C5A883;
+}
+
+#kun {
+    background-color: #C5A883;
+}
+
+#dalj {
+    background-color: #A98E6C;
+}
+
+#kri {
+    background-color: #866B49;
+}
+
+#skinidnevni {
+    display: none;
+    padding-bottom: 5%;
+    text-align: center;
+    color: white;
+    font-weight: 900;
+}
+
+#skininedeljni {
+    display: none;
+    padding-bottom: 5%;
+    text-align: center;
+    color: white;
+    font-weight: 900;
+}
+
+#skinimesecni {
+    display: none;
+    padding-bottom: 5%;
+    text-align: center;
+    color: white;
+    font-weight: 900;
+}
+
+.tarot {
+    margin-top: 120px;
+    display: inline;
+    float: left;
+    width: 100%;
+}
+
+.kugla {
+    background-image: url('img/ruke2.png');
+    background-size: 100% 100%; /*w h*/
+    background-repeat: no-repeat;
+    height: 800px;
+}
+
+.hipnoza {
+    background-image: url('img/books.png');
+    background-size: 100% 100%; /*w h*/
+    background-repeat: no-repeat;
+    height: 800px;
+}
+
+.img-response {
+    width: 600px;
+    height: 600px;
+}
+
+.reiki {
+    background-color: #CBBDAC;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 0;
+    border: 1px solid #C5A883;
+    text-align: center;
+    padding: 0px;
+}
+
+.reiki img {
+   border-radius: 50%;
+   margin-left: auto;
+   margin-right: auto;
+   display: block;
+   margin-bottom: 20%;
+   border: 1px solid #C5A883;
+}
+
+.brown {
+
+    background-color: #C5A883;
+    border-radius: 10px;
+}
+
+.brown:hover {
+    background-color: #CBBDAC;
+    border-radius: 10px;
+}
+
+.astrolog {
+    background-color: #CBBDAC;
+    display: inline-block;
+    margin: 20px;
+    border: 1px solid #C5A883;
+    text-align: center;
+    padding: 0px;
+}
+
+.astrolog img {
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 20%;
+    border: 1px solid #C5A883;
+}
+
+.library {
+    background-color: #CBBDAC;
+    display: inline-block;
+    width: 180px;
+    height: 304px;
+    margin: 20px;
+    border: 1px solid #C5A883;
+    text-align: center;
+    padding: 0px;
+}
+
+
+.library img { 
+     margin-left: auto;
+     margin-right: auto;
+     display: block;
+     border: 1px solid #C5A883;
+}
+
+.readmore {
+    color: white;
+    background-color: #FC3737;
+    border-radius: 20px;
+    text-align: center;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.readmore2 {
+    color: white;
+    background-color: #FC3737;
+    border-radius: 20px;
+    text-align: center;
+    width: 50%;
+    height: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    padding-top: 2%;
+}
+
+.readmore2:hover {
+    color: #FC3737;
+    background-color: white;
+    text-decoration: none !important;
+}
+
+.topic {
+    background-color: #C5A883;
+    color: white;
+    border: 2px solid #CBBDAC;
+    cursor: pointer;
+}
+
+.komentari {
+   padding-top: 2%;
+}
+
+#dugm {
+    cursor: pointer;
+}
+
+#pravljenjeTeme {
+    visibility: hidden;
+    cursor: pointer;
+}
+
+.line {
+    height: 10px;
+    width: 100%;
+    border-bottom: 3px solid #c5a883;
+}
+
+#poruci {
+    display: none;
+}
+
+.category {
+    margin-left: 1% !important;
+}
+.tarotExpert {
+    background-color: #CBBDAC;
+    display: inline-block;
+    width: 180px;
+    height: 304px;
+    margin: 20px;
+    border-top: 2px solid #C5A883;
+    text-align: center;
+    padding: 0px;
+}
+
+.tarotExpert img {
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 20%;
+    border: 1px solid #C5A883;
+
+}
+
+.img-details {
+    border-radius: 50%;
+    border: 1px solid #C5A883;
+}
+
+
+.about {
+    color: white;
+    background-color: #C5A883;
+    position: relative;
+    bottom: 0px;
+    cursor: pointer;
+}
+
+.white-fixed {
+    position: fixed;
+    height: 150px;
+    width: 100%;
+    bottom: 80px;
+    opacity: 1;
+    background-image: linear-gradient(transparent, white);
+    z-index: 10;
+    left: 0px;
+}
+
+.no-space {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-image:url("img/cosmos.png");
+    background-size:cover;
+}
+
+.footer {
+    color: white !important;
+    background-color: #C5A883 !important;
+    z-index:4;
+    height:80px;
+    width:105%;
+    position:fixed;
+    bottom:0;
+}
+
+.training {
+    background-color: #FC3737;
+    color: white;
+    font-weight: 600;
+    z-index: 15;
+    text-align: center;
+    height: 60px;
+    width: 200px;
+    border-radius: 10px;
+    padding-top: 2%;
+    letter-spacing: 3px;
+    cursor: pointer;
+    box-shadow: 3px 5px #888888;
+}
+
+
+.training:hover {
+     background-color: #3c2a40;
+     color: #e0abbf;
+}
+
+.training-right {
+    background-color: #FC3737;
+    color: white;
+    font-weight: 600;
+    z-index: 15;
+    text-align: center;
+    height: 60px;
+    width: 200px;
+    border-radius: 10px;
+    padding-top: 1%;
+    letter-spacing: 3px;
+    cursor: pointer;
+    box-shadow: 3px 5px #888888;
+    margin-right: 1%;
+}
+
+a.open-card {
+    background-color: #FC3737;
+    color: white;
+    font-weight: 600;
+    z-index: 15;
+    text-align: center;
+    border-radius: 10px;
+    padding: 2%;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    box-shadow: 1px 1.5px #888888;
+}
+
+a.open-card:hover {
+    background-color: #3c2a40;
+    color: #e0abbf;
+}
+
+.open-card {
+    background-color: #FC3737;
+    color: white;
+    font-weight: 600;
+    z-index: 15;
+    text-align: center;
+    border-radius: 10px;
+    padding: 2%;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    box-shadow: 1px 1.5px #888888;
+    width: 36%;
+}
+
+.open-card:hover {
+    background-color: #3c2a40;
+    color: #e0abbf;
+}
+
+.training-right:hover {
+    background-color: #3c2a40;
+    color: #e0abbf;
+}
+
+.flags-srb {
+    z-index:20;
+    position: fixed;
+    top:5px;
+    right:31px;
+    cursor: pointer;
+}
+
+.flags-eng {
+    z-index: 20;
+    position: fixed;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+}
+
+.niplusplus {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.social {
+    display: inline;
+
+}
+.social img {
+   float: right;
+}
+
+.icon {
+    padding-left: 1%;
+    padding-right: 1%;
+    margin-top: 10%;
+    cursor: pointer;
+}
+
+.header {
+    color: #C5A883;
+    text-shadow: 2px 2px black;
+    text-align: center;
+    z-index: 10;
+    padding-top: 10%;
+}
+
+.center {
+    margin-left:auto;
+    margin-right: auto;
+    display: block;
+}
+
+.pay-rectangle {
+    background-color: white;
+    border-radius: 10px;
+    border: 2px solid #C5A883;
+    height: 100px;
+    width: 270px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    z-index:10;
+}
+
+.pay-rectangle h1 {
+    text-align: center;
+    color: #C5A883;
+    font-size:2em;
+    font-weight: 500;
+}
+
+#imgMem {
+    transition: ease-in-out, width .35s ease-in-out;
+    z-index: 20;
+    margin-left: 2%;
+}
+
+input[type=password] {
+    width: 100%;
+    transition: ease-in-out, width .35s ease-in-out;
+    z-index: 20;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #C5A883;
+    background-color: white;
+    margin: 1%;
+}
+
+
+input[type=email] {
+    width: 100%;
+    transition: ease-in-out, width .35s ease-in-out;
+    z-index: 20;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #C5A883;
+    background-color: white;
+    margin: 1%;
+}
+
+input[type=text] {
+    width: 100%;
+    transition: ease-in-out, width .35s ease-in-out;
+    z-index: 20;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #C5A883;
+    background-color: white;
+    margin:1%;
+}
+
+
+input[type=submit] {
+    width: 30%;
+    transition: ease-in-out, width .35s ease-in-out;
+    z-index: 20;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #C5A883;
+    color: #C5A883;
+    font-weight: 600;
+    margin: 1%;
+    margin-right: 0;
+    float: right;
+    text-shadow: 1px 1px #000;
+}
+
+input[type=submit]:hover {
+    color: white;
+    background-color: #C5A883;
+}
+
+button {
+    width: 30%;
+    transition: ease-in-out, width .35s ease-in-out;
+    z-index: 20;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #C5A883;
+    color: #C5A883;
+    font-weight: 600;
+    margin: 1%;
+    margin-right: 0;
+    float: right;
+    text-shadow: 1px 1px #000;
+}
+
+button::after hover {
+    color: white;
+    background-color: #C5A883;
+}
+
+select {
+    width: 30%;
+    transition: ease-in-out, width .35s ease-in-out;
+    z-index: 20;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #C5A883;
+    color: grey;
+    margin: 1%;
+    margin-left: 5px;
+    float: left;
+}
+
+textarea {
+    width: 100%;
+    height: 160px;
+}
+
+#textarea {
+    transition: ease-in-out, width .35s ease-in-out;
+    z-index: 20;
+    border-radius: 10px;
+    border: 2px solid #C5A883;
+    background-color: white;
+    margin: 1%;
+}
+
+.gold-text {
+    color: #C5A883;
+    font-weight: 600;
+    text-align: center;
+    text-shadow: 1px 1px black;
+}
+
+.form {
+    z-index: 20;
+}
+
+form {
+    z-index: 20;
+}
+
+.spil {
+    position: absolute;
+}
+
+.karta {
+    position: relative;
+    margin-top: 100px;
+}
+
+.opis-karte {
+    padding-left: 1%;
+    color: white;
+    background-color:#533F56;
+    border-radius: 15px;
+    display: none;
+}
+
+.opis-karte h5{
+    text-align: center;
+    font-weight: 700;
+}
+
+.opis-karte p{
+    text-align: justify;
+    padding: 1%;
+}
+
+.ljub-ruka {
+    background-image: url("img/ljubicastaruka.png");
+    background-size: 100% 100%;
+    height: 700px;
+}
+
+.round-image img{
+    border-radius: 50%;
+    padding: 5%;
+}
+
+.kartica {
+    background-color: #CBBDAC;
+    color: white;
+}
+
+.kartica h4{
+    padding-top: 3%;
+}
+
+.kartica-tamna {
+    color: white;
+    background-color: #C5A883;
+    text-align: justify;
+}
+
+.kartica-tamna p {    
+    padding:5%;
+}
+
+.kartica-dugme {
+    color: white;
+    font-weight: 700;
+    background-color: #CBBDAC;
+    height: 50px;
+    padding-top: 2%;
+    width: 100%;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 2px 3px #C5A883;
+}
+
+a.kartica-dugme-a {
+    text-align:center;
+    color: white;
+}
+
+
+.kartica-dugme:hover {
+    color: white;
+    background-color: #C5A883;
+    cursor: pointer;
+}
+
+.white-quest {
+    text-align: center;
+    font-weight: 700;
+    color: white;
+}
+
+.Collapsible {
+    color: white;
+    background-color: #C5A883;
+    padding: 1%;
+    border: 1px solid #CBBDAC;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.Collapsible__contentInner p {
+    background-color: #CBBDAC;
+}
+
+.komentar {
+    border: 2px solid #CBBDAC;
+    color: white;
+    background-color: #C5A883;
+}
+
+.white-naslov {
+    text-align: center;
+    color: white;
+}
+
+@media only screen and (max-width:1440px) {
+    .women {
+        bottom: -100px;
+     }
+}
+
+
+    @media only screen and (max-width:1280px) {
+        .home-text {
+            top: 80px;
+            padding: 0;
+        }
+
+        .women {
+            bottom: -180px;
+        }
+    }
+
+    @media only screen and (max-width: 1024px) {
+        .home-text {
+            top: 80px;
+            padding: 0;
+        }
+
+            .home-text p {
+                font-size: 0.9em;
+            }
+
+        .women {
+            bottom: -160px;
+        }
+
+        .women-payment {
+            bottom: -160px;
+        }
+
+        .text-dark {
+            font-size: 0.9em;
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        .home-text {
+            top: 80px;
+            padding: 0;
+            font-size: 0.85em;
+        }
+
+        .women {
+            bottom: -180px;
+        }
+
+        .women-payment {
+            bottom: -180px;
+        }
+
+        .text-dark {
+            font-size: 0.7em;
+        }
+
+        .logo-nav {
+            height: 40px;
+            width: 80px;
+        }
+
+        .women {
+            bottom: -160px;
+            right: -650px;
+        }
+    }
+
+    @media only screen and (max-width: 425px) {
+
+        body, html {
+            height: 100vh;
+        }
+
+        .nav-guru {
+            width: 22%;
+        }
+
+        .home-text {
+            padding: 0;
+            font-size: 0.85em;
+            padding-right: 5%;
+            position: relative;
+            z-index: 5;
+            margin-top: 20px;
+        }
+
+            .home-text p {
+                z-index: 5;
+            }
+
+        .women {
+            height: 450px;
+            width: 620px;
+            z-index: 6;
+            position: static;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            margin-bottom: 50px;
+            margin-right: 150px;
+        }
+
+        .women-payment {
+            height: 450px;
+            width: 620px;
+            z-index: 6;
+            position: static;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            margin-bottom: 50px;
+            margin-right: 150px;
+        }
+
+        .text-dark {
+            font-size: 0.7em;
+        }
+
+        .logo-nav {
+            height: 40px;
+            width: 80px;
+        }
+
+        .blurred {
+            position: absolute;
+            z-index: 1;
+            height: 70vh;
+            left: 0px;
+            filter: blur(28px);
+            -webkit-filter: blur(28px);
+        }
+
+        .flags-srb {
+            right: 195px;
+        }
+
+        .flags-eng {
+            right: 220px;
+        }
+
+        .training {
+            height: 46px;
+        }
+
+        .icon {
+            margin-top: 0.5%;
+        }
+
+        p.niplusplus {
+            display: none;
+        }
+
+        .niplusplus {
+            font-size: 0.5em;
+            height: 30px;
+            width: 50px;
+        }
+
+        .nav-guru {
+            border-radius: 0px !important;
+            width: 18%;
+        }
+
+        .header {
+            padding-top: 25%;
+        }
+
+        .astrolog {
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        .img-response {
+            display: none !important;
+        }
+        .astrologija {
+            margin-top: 50px !important;
+        }
+        .tarotExpert {
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+    }
+
+    @media only screen and (max-width: 425px) {
+        .flags-srb {
+            right: 165px;
+        }
+
+        .flags-eng {
+            right: 200px;
+        }
+    }
